@@ -1,0 +1,9 @@
+{
+  "retrieved_at_utc": "2026-11-29T13:59:13.034753+00:00",
+  "start_inclusive_utc": "2026-11-22",
+  "end_exclusive_utc": "2026-11-29",
+  "sources": {
+    "intensity": "https://api.carbonintensity.org.uk/intensity/2026-11-22/2026-11-29",
+    "generation": "https://api.carbonintensity.org.uk/generation/2026-11-22/2026-11-29"
+  }
+}
